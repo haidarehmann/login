@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - David Fitness </title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: url(img2.jpg);
+            background-size: cover;
+            color: white;
+            text-align: center;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .flex-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 150px;
+            flex-direction: column;
+
+        }
+
+        .login-box {
+            padding: 0px;
+            border-radius: 10px;
+            width: 400px;
+            margin: auto;
+            background-color: rgba(177, 166, 166, 0.7);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+
+        }
+
+        .form-group input {
+            background-color: black;
+            color: white;
+            width: 75%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: none;
+            font-size: 16px;
+        }
+
+        .forget {
+            background: black;
+            color: white;
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        h1 {
+            padding: 10px;
+            margin: 20px;
+            color: white;
+            text-align: center;
+            border-radius: 20px;
+        }
+
+        h2 {
+            padding: 10px;
+            margin: 20px;
+            color: black;
+            text-align: center;
+            border-radius: 20px;
+        }
+
+        .create {
+            background: black;
+            color: white;
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .form-group label {
+            color: black;
+            font-size: 15px;
+            text-align: left;
+            width: 75%;
+        }
+        .signup-box {
+            padding: 3px;
+            margin: auto;
+            width: 50px;
+            border: none;
+            cursor: pointer;
+            background-color: rgb(8, 8, 139);
+            ;
+            color: white;
+        }
+
+        .signup-box:hover {
+            background-color: darkred;
+        }
+    </style>
+
+<body>
+    <!-- Login Box -->
+    <h1>Creat an account</h1>
+    <div class="login-box">
+        <h2>LogIn</h2>
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="email" placeholder="Email or Phone" id="email" required>
+            <label for="password">Password</label>
+            <input type="password" placeholder="Enter your Password" id="password" required>
+        </div>
+        <div class="form-buttons">
+            <button type="submit" class="create" id="login">login</button>
+            <button class="forget" id="forgetBtn">Forget password</button>
+            <a class="signup-box" href="idx4.html">Sigup</a>
+        </div>
+</body>
+<script src="script1.js"></script>
+
+</html>

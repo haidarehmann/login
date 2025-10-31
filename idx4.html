@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Dvid Fitness</title>
+</head>
+<style>
+    body {
+        margin: 0px;
+        font-family: Arial, sans-serif;
+        background: url(img2.jpg);
+        background-size: cover;
+        color: white;
+        text-align: center;
+        padding: 30px;
+    }
+
+    a {
+        text-decoration: none;
+        font-size: 18px;
+        display: inline-block;
+        margin-bottom: 20px;
+    }
+
+    .signup-box {
+        padding: 0px;
+        border-radius: 10px;
+        width: 400px;
+        margin: auto;
+        background-color: rgba(177, 166, 166, 0.7);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    }
+
+    .form-group input {
+        width: 70%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 8px;
+        border: none;
+        background-color: black;
+        color: white;
+        font-size: 16px;
+    }
+
+    .form-buttons a {
+        padding: 10px 15px;
+        margin: 2px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 10px;
+        text-decoration: none;
+        display: inline;
+    }
+
+    .create {
+        color: white;
+        background-color: black;
+        padding: 10px 20px;
+        margin: 10px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    .login-box {
+        padding: 5px;
+        width: 50px;
+        margin: auto;
+        background-color: rgb(8, 8, 139);
+        color: white;
+        cursor: pointer;
+    }
+
+    .login-box:hover {
+        background-color: darkred;
+    }
+
+    .flex-box {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 150px;
+    }
+     .form-group{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .form-group label {
+        color: black;
+        font-size: 15px;
+        text-align: left;
+        width: 70%;
+        margin-top: 5px;
+    }
+
+    h1 {
+        padding: 10px;
+        margin: 20px;
+        color: black;
+        text-align: center;
+        border-radius: 20px;
+    }
+
+    .signBtn {
+        background: black;
+        color: white;
+        padding: 10px 20px;
+        margin: 10px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+</style>
+</head>
+
+<body>
+    <!-- SignUp  Box -->
+    <div class="signup-box" id="signup">
+        <h1>Sign Up</h1>
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter your Username">
+            <label for="g-mail">G-mail</label>
+            <input type="email" id="g-mail" placeholder="Enter your G-mail">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your Password">
+            <label for="password">Confirm-Password</label>
+            <input type="password" id="confirm-password" placeholder="Confirm your password">
+        </div>
+        <div>
+            <button type="submit" class="create">Create Account</button>
+            <button class="signBtn" id="signupbtn">Signup</button>
+            <a class="login-box" href="idx3.html">login</a>
+        </div>
+</body>
+<script type="module" src="script2.js" defer></script>
+
+</html>
